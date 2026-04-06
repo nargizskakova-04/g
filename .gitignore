@@ -1,1 +1,5 @@
-.heic
+*.HEIC
+.venv
+zone_picker.py
+zones_output.txt
+*.html
